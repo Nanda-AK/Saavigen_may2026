@@ -32,6 +32,25 @@ export const advisor: Person & { credentials: string[]; experience: string } = {
   linkedin: "https://www.linkedin.com/in/jamuna-swamy-27a5a46/",
 };
 
+export const leadership: Person[] = [
+  {
+    id: "leepsa-sahu",
+    name: "Leepsa Sahu",
+    role: "Director Business Development & Strategic Partnerships",
+    bio: "Leepsa leads enterprise business development and strategic partnerships at SaaviGenAI. She works with customers and technology partners to help enterprises see how AI is used across their organisations, investigate risky activity and strengthen AI governance.\n\nShe brings 25+ years of experience in enterprise technology delivery, programme management and client engagement, including roles at Wipro and Infosys. Her work spans telecom, banking and financial services across India, Canada and UK.",
+    photo: "/images/team/leepsa-sahu.webp",
+    linkedin: "https://www.linkedin.com/in/leepsa-sahu-27472011a/",
+  },
+  {
+    id: "deepak-chakravarthy",
+    name: "Deepak Chakravarthy",
+    role: "Creative Technology Strategist",
+    bio: "Deepak Chakravarthy brings over 25+ years of experience in technology, spanning web development, software architecture, platform engineering and technology consulting. His expertise includes WordPress development, custom software solutions, complex system integrations, digital platform architecture and emerging AI technologies.",
+    photo: "/images/team/deepak-chakravarthy.webp",
+    linkedin: "https://www.linkedin.com/in/macrodreams/",
+  },
+];
+
 export const foundingMembers: Person[] = [
   { id: "aamir-hamza", name: "Aamir Hamza", photo: "/images/team/aamir-hamza.webp", linkedin: "https://www.linkedin.com/in/aamir-hamza-tabani/" },
   { id: "atharv-chouhan", name: "Atharv Chouhan", photo: "/images/team/atharv-chouhan.webp", linkedin: "https://www.linkedin.com/in/atharv-chouhan-94a074384" },
