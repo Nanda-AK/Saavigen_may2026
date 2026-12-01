@@ -5,7 +5,7 @@ import { FillText } from "@/components/ui/FillText";
 import { Icon } from "@/components/ui/Icon";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section, SectionHeader } from "@/components/ui/Section";
-import { advisor, founder, foundingMembers, type Person } from "@/content/team";
+import { advisor, founder, foundingMembers, leadership, type Person } from "@/content/team";
 import { pageMetadata } from "@/lib/metadata";
 import { cn } from "@/lib/utils";
 
@@ -43,7 +43,11 @@ function Profile({ person, reverse = false, children }: { person: Person; revers
         <p className="text-[1rem] font-medium text-ink-muted">{person.role}</p>
         <h3 className="mt-2 text-[2.5rem] font-semibold leading-none tracking-[-0.045em] text-ink md:text-[3.5rem]">{person.name}</h3>
         {children}
-        <p className="mt-6 max-w-[56ch] text-lead text-ink-soft">{person.bio}</p>
+        {person.bio?.split(/\n\n+/).map((para, i) => (
+          <p key={i} className={cn(i === 0 ? "mt-6" : "mt-4", "max-w-[56ch] text-lead text-ink-soft")}>
+            {para}
+          </p>
+        ))}
         <LinkedInLink href={person.linkedin} name={person.name} className="mt-8" />
       </div>
     </article>
@@ -84,10 +88,10 @@ export default function CompanyPage() {
         </figure>
       </Section>
 
-      {/* 7.3 Founder + 7.4 Senior Advisor & Mentor */}
+      {/* 7.3 Founder + 7.4 Senior Advisor & Mentor + Leadership */}
       <Section tone="sunken" labelledBy="leadership-title">
         <h2 id="leadership-title" className="sr-only">
-          Founder and advisor
+          Leadership
         </h2>
         <div className="grid gap-24 lg:gap-32">
           <Profile person={founder} />
@@ -102,6 +106,9 @@ export default function CompanyPage() {
               ))}
             </ul>
           </Profile>
+          {leadership.map((person, i) => (
+            <Profile key={person.id} person={person} reverse={i % 2 === 1} />
+          ))}
         </div>
       </Section>
 
