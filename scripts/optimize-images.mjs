@@ -21,6 +21,7 @@ const JOBS = [
   team("tulasi_patil.jpeg", "tulasi-patil"),
   team("yasar.png", "yasar-ameen"),
   team("thejaswani.jpg", "thejaswani"),
+  team("dr_chinmay_hegde.jpg", "dr-chinmay-hegde"),
   team("leepsa_sahu.jpg", "leepsa-sahu"),
   team("deepak_chakravarthy.jpg", "deepak-chakravarthy"),
   // CCCL event article gallery

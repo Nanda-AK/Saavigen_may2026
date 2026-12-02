@@ -42,6 +42,7 @@ function Profile({ person, reverse = false, children }: { person: Person; revers
       <div data-reveal style={{ "--reveal-index": 1 } as React.CSSProperties} className="md:col-span-7">
         <p className="text-[1rem] font-medium text-ink-muted">{person.role}</p>
         <h3 className="mt-2 text-[2.5rem] font-semibold leading-none tracking-[-0.045em] text-ink md:text-[3.5rem]">{person.name}</h3>
+        {person.subtitle ? <p className="mt-5 text-[1rem] text-ink-muted">{person.subtitle}</p> : null}
         {children}
         {person.bio?.split(/\n\n+/).map((para, i) => (
           <p key={i} className={cn(i === 0 ? "mt-6" : "mt-4", "max-w-[56ch] text-lead text-ink-soft")}>
