@@ -6,6 +6,7 @@ export type Person = {
   id: string; // also the #anchor on /company/, e.g. /company/#nanda-kumar
   name: string;
   role?: string;
+  subtitle?: string;
   bio?: string;
   photo: string;
   linkedin: string;
@@ -33,6 +34,15 @@ export const advisor: Person & { credentials: string[]; experience: string } = {
 };
 
 export const leadership: Person[] = [
+  {
+    id: "dr-chinmay-hegde",
+    name: "Dr. Chinmay Hegde (H.C.)",
+    role: "Senior Advisor & Mentor",
+    subtitle: "Co-Founder, CEO & Managing Director, Astrikos AI",
+    bio: "A seasoned technology leader and entrepreneur with 23+ years of experience across Artificial Intelligence, Cybersecurity, enterprise product development and business strategy. His professional journey includes developing products for global technology companies such as Apple, McAfee, Symantec and Cisco.\n\nHe leads Astrikos AI, a centralized intelligence platform that leverages IT and OT data convergence to transform smart cities, data centers and manufacturing facilities through AI-driven operational intelligence, efficiency and sustainability.\n\nAs a mentor at Atal Innovation Mission and SaaviGenAI, he brings extensive expertise in technology innovation, entrepreneurship, strategic business growth and scaling AI-powered enterprise solutions.",
+    photo: "/images/team/dr-chinmay-hegde.webp",
+    linkedin: "https://www.linkedin.com/in/chinmayth/",
+  },
   {
     id: "leepsa-sahu",
     name: "Leepsa Sahu",
